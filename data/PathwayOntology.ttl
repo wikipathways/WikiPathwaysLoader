@@ -7,13 +7,13 @@
 @base <http://purl.obolibrary.org/obo/pw.owl> .
 
 <http://purl.obolibrary.org/obo/pw.owl> rdf:type owl:Ontology ;
-                                         owl:versionIRI <http://purl.obolibrary.org/obo/pw/releases/2026-05-16/pw.owl> ;
+                                         owl:versionIRI <http://purl.obolibrary.org/obo/pw/releases/2026-11-14/pw.owl> ;
                                          <http://purl.obolibrary.org/obo/dc_creator> "G. Thomas Hayman"^^xsd:string ,
                                                                                      "Victoria Petri"^^xsd:string ;
-                                         <http://purl.obolibrary.org/obo/owl_versionInfo> "2026-05-16"^^xsd:string ;
+                                         <http://purl.obolibrary.org/obo/owl_versionInfo> "2026-11-14"^^xsd:string ;
                                          <http://purl.obolibrary.org/obo/terms_license> <https://creativecommons.org/licenses/by/4.0/> ;
-                                         <http://www.geneontology.org/formats/oboInOwl#auto-generated-by> "--RGD OBO FILE GENERATOR -- build 2026-05-05 --"^^xsd:string ;
-                                         <http://www.geneontology.org/formats/oboInOwl#date> "16:05:2026 20:13"^^xsd:string ;
+                                         <http://www.geneontology.org/formats/oboInOwl#auto-generated-by> "--RGD OBO FILE GENERATOR -- build 2026-10-26 --"^^xsd:string ;
+                                         <http://www.geneontology.org/formats/oboInOwl#date> "14:11:2026 20:13"^^xsd:string ;
                                          <http://www.geneontology.org/formats/oboInOwl#default-namespace> "pathway"^^xsd:string ;
                                          <http://www.geneontology.org/formats/oboInOwl#hasOBOFormatVersion> "1.2"^^xsd:string ;
                                          <http://www.geneontology.org/formats/oboInOwl#saved-by> "gthayman"^^xsd:string .
@@ -2029,7 +2029,7 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                             rdfs:subClassOf <http://purl.obolibrary.org/obo/PW_0000094> ;
                                             <http://purl.obolibrary.org/obo/IAO_0000115> "Those pathways of DNA damage response that occur during the G1 phase."^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "pathway"^^xsd:string ;
-                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "G1/S DNA Damage Checkpoints"^^xsd:string ;
+                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "G1/S DNA Damage Checkpoints"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#id> "PW:0000095"^^xsd:string ;
                                             rdfs:label "G1/S DNA damage checkpoint pathway"^^xsd:string .
 
@@ -2238,7 +2238,7 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                             rdfs:subClassOf <http://purl.obolibrary.org/obo/PW_0000009> ;
                                             <http://purl.obolibrary.org/obo/IAO_0000115> "The apoptotic pathway involving the death receptors-mediated route of caspase activation. Members of the tumor necrosis superfamily such as the better known Tnf-alpha (Tnf), Fas ligand or Trail elicit apoptosis via receptor-associated adapters."^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "pathway"^^xsd:string ;
-                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Caspase activation via extrinsic apoptotic signalling pathway"^^xsd:string ,
+                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Caspase activation via extrinsic apoptotic signalling pathway"^^xsd:string ,
                                                                                                              "death receptor mediated apoptotic pathway"^^xsd:string ,
                                                                                                              "extrinsic apoptotic signaling pathway"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#id> "PW:0000106"^^xsd:string ;
@@ -9685,7 +9685,7 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                             rdfs:subClassOf <http://purl.obolibrary.org/obo/PW_0000107> ;
                                             <http://purl.obolibrary.org/obo/IAO_0000115> "Those enzymatic reactions involved in the degradation of DDT - a chlorinated organic insecticide and environmental pollutant. Although it is banned in the United States, it is still widely used in developing countries."^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "pathway"^^xsd:string ;
-                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "1,1,1-trichloro-2,2-bis-(4-chlorophenyl)ethane catabolic process "^^xsd:string ,
+                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "1,1,1-trichloro-2,2-bis-(4-chlorophenyl)ethane catabolic process"^^xsd:string ,
                                                                                                              "DDT degradation pathway"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#id> "PW:0000519"^^xsd:string ;
                                             rdfs:label "1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane degradation pathway"^^xsd:string .
@@ -11045,7 +11045,7 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                                             ] ;
                                             <http://purl.obolibrary.org/obo/IAO_0000115> "The uptake and efflux routes of iron transport. Several systems mediate uptake of recycled and dietary iron. One system is involved in the efflux."^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "pathway"^^xsd:string ;
-                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Iron uptake and transport"^^xsd:string ,
+                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Iron uptake and transport"^^xsd:string ,
                                                                                                              "iron ion transport"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#id> "PW:0000591"^^xsd:string ;
                                             rdfs:label "iron transport pathway"^^xsd:string .
@@ -16226,7 +16226,7 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                             <http://www.geneontology.org/formats/oboInOwl#created_by> "vpetri"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#creation_date> "2011-06-03T04:12:23Z"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "pathway"^^xsd:string ;
-                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Pyrimidine salvage"^^xsd:string ,
+                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Pyrimidine salvage"^^xsd:string ,
                                                                                                              "pyrimidine-containing compound salvage"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#id> "PW:0000863"^^xsd:string ;
                                             rdfs:label "pyrimidine salvage pathway"^^xsd:string .
@@ -18976,7 +18976,7 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                             <http://www.geneontology.org/formats/oboInOwl#creation_date> "2012-06-05T10:44:24Z"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "pathway"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "The phototransduction cascade"^^xsd:string ,
-                                                                                                             "phototransduction "^^xsd:string ;
+                                                                                                             "phototransduction"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#id> "PW:0001008"^^xsd:string ;
                                             rdfs:label "photosignal transduction pathway"^^xsd:string .
 
@@ -21630,7 +21630,7 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                             <http://www.geneontology.org/formats/oboInOwl#created_by> "vpetri"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#creation_date> "2012-11-08T15:18:18Z"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "pathway"^^xsd:string ;
-                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Clathrin-mediated endocytosis"^^xsd:string ,
+                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Clathrin-mediated endocytosis"^^xsd:string ,
                                                                                                              "clathrin-dependent endocytosis"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#id> "PW:0001142"^^xsd:string ;
                                             rdfs:label "clathrin-mediated endocytosis pathway"^^xsd:string .
@@ -24199,7 +24199,7 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                             <http://www.geneontology.org/formats/oboInOwl#created_by> "vpetri"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#creation_date> "2013-05-13T11:18:16Z"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "pathway"^^xsd:string ;
-                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Tryptophan catabolism"^^xsd:string ,
+                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Tryptophan catabolism"^^xsd:string ,
                                                                                                              "tryptophan catabolic process"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#id> "PW:0001281"^^xsd:string ;
                                             rdfs:label "tryptophan degradation pathway"^^xsd:string .
@@ -25062,7 +25062,7 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                             <http://www.geneontology.org/formats/oboInOwl#creation_date> "2013-05-22T13:16:35Z"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "pathway"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Mitochondrial tRNA aminoacylation"^^xsd:string ,
-                                                                                                             "tRNA aminoacylation for mitochondrial protein translation "^^xsd:string ;
+                                                                                                             "tRNA aminoacylation for mitochondrial protein translation"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#id> "PW:0001324"^^xsd:string ;
                                             rdfs:label "mitochondrial aminoacyl-tRNA biosynthetic pathway"^^xsd:string .
 
@@ -28312,7 +28312,7 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                             <http://www.geneontology.org/formats/oboInOwl#created_by> "vpetri"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#creation_date> "2014-01-30T14:38:48Z"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "pathway"^^xsd:string ;
-                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Retinoid metabolism disease events"^^xsd:string ;
+                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Retinoid metabolism disease events"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#id> "PW:0001499"^^xsd:string ;
                                             rdfs:label "altered retinoid metabolic pathway"^^xsd:string .
 
@@ -28519,7 +28519,7 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                             <http://www.geneontology.org/formats/oboInOwl#creation_date> "2014-02-26T10:36:07Z"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "pathway"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "BPA response pathway"^^xsd:string ,
-                                                                                                             "response to bisphenol A "^^xsd:string ;
+                                                                                                             "response to bisphenol A"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#id> "PW:0001511"^^xsd:string ;
                                             rdfs:label "bisphenol A response pathway"^^xsd:string .
 
@@ -35216,7 +35216,7 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                             <http://www.geneontology.org/formats/oboInOwl#created_by> "vpetri"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#creation_date> "2015-09-01T15:54:44Z"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "pathway"^^xsd:string ;
-                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Plasmalogen biosynthesis"^^xsd:string ;
+                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Plasmalogen biosynthesis"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#id> "PW:0001877"^^xsd:string ;
                                             rdfs:label "plasmalogen biosynthetic pathway"^^xsd:string .
 
@@ -49865,7 +49865,7 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                             <http://www.geneontology.org/formats/oboInOwl#created_by> "gthayman"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#creation_date> "2023-03-27T13:53:58Z"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "pathway"^^xsd:string ;
-                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Toll Like Receptor TLR6:TLR2 Cascade"^^xsd:string ,
+                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Toll Like Receptor TLR6:TLR2 Cascade"^^xsd:string ,
                                                                                                              "toll-like receptor TLR6:TLR2 signaling pathway"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#id> "PW:0002651"^^xsd:string ;
                                             rdfs:label "Toll-like receptor TLR6:TLR2 signaling pathway"^^xsd:string .
@@ -50013,7 +50013,7 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                             <http://www.geneontology.org/formats/oboInOwl#creation_date> "2023-08-24T16:23:52Z"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "pathway"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Galactose catabolism"^^xsd:string ,
-                                                                                                             "galactose catabolic process "^^xsd:string ;
+                                                                                                             "galactose catabolic process"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#id> "PW:0002658"^^xsd:string ;
                                             rdfs:label "galactose degradation pathway"^^xsd:string .
 
@@ -50180,7 +50180,7 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                             <http://www.geneontology.org/formats/oboInOwl#creation_date> "2023-08-25T16:54:51Z"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "pathway"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Fructose metabolism"^^xsd:string ,
-                                                                                                             "fructose metabolic process "^^xsd:string ;
+                                                                                                             "fructose metabolic process"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#id> "PW:0002666"^^xsd:string ;
                                             rdfs:label "fructose metabolic pathway"^^xsd:string .
 
@@ -50201,7 +50201,7 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                             <http://www.geneontology.org/formats/oboInOwl#creation_date> "2023-08-25T17:01:45Z"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "pathway"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Fructose biosynthesis"^^xsd:string ,
-                                                                                                             "fructose biosynthetic process "^^xsd:string ;
+                                                                                                             "fructose biosynthetic process"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#id> "PW:0002667"^^xsd:string ;
                                             rdfs:label "fructose biosynthetic pathway"^^xsd:string .
 
@@ -50685,7 +50685,7 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                             <http://www.geneontology.org/formats/oboInOwl#created_by> "gthayman"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#creation_date> "2025-03-13T13:23:08Z"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "pathway"^^xsd:string ;
-                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Heparan sulfate/heparin (HS-GAG) metabolism"^^xsd:string ,
+                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Heparan sulfate/heparin (HS-GAG) metabolism"^^xsd:string ,
                                                                                                              "heparan sulfate proteoglycan metabolic process"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#id> "PW:0002691"^^xsd:string ;
                                             rdfs:label "heparan sulfate metabolic pathway"^^xsd:string .
@@ -50787,7 +50787,7 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                             <http://www.geneontology.org/formats/oboInOwl#created_by> "gthayman"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#creation_date> "2025-03-19T13:58:25Z"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "pathway"^^xsd:string ;
-                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Chondroitin sulfate/dermatan sulfate metabolism"^^xsd:string ,
+                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Chondroitin sulfate/dermatan sulfate metabolism"^^xsd:string ,
                                                                                                              "chondroitin sulfate proteoglycan metabolic process"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#id> "PW:0002696"^^xsd:string ;
                                             rdfs:label "chondroitin sulfate metabolic pathway"^^xsd:string .
@@ -50892,7 +50892,7 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "pathway"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Epigenetic regulation of gene expression"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#id> "PW:0002701"^^xsd:string ;
-                                            rdfs:label "epigenetic regulation of gene expression pathway"^^xsd:string .
+                                            rdfs:label "epigenetic regulation of gene expression pathway"^^xsd:string .
 
 [ rdf:type owl:Axiom ;
    owl:annotatedSource <http://purl.obolibrary.org/obo/PW_0002701> ;
@@ -51261,7 +51261,7 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                             <http://www.geneontology.org/formats/oboInOwl#created_by> "gthayman"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#creation_date> "2025-04-25T11:07:48Z"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "pathway"^^xsd:string ;
-                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Mitochondrial translation termination"^^xsd:string ;
+                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Mitochondrial translation termination"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#id> "PW:0002719"^^xsd:string ;
                                             rdfs:label "mitochondrial translation termination pathway"^^xsd:string .
 
@@ -51438,7 +51438,7 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                             <http://www.geneontology.org/formats/oboInOwl#created_by> "gthayman"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#creation_date> "2025-05-07T14:26:40Z"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "pathway"^^xsd:string ;
-                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Mitotic Telophase/Cytokinesis"^^xsd:string ,
+                                            <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Mitotic Telophase/Cytokinesis"^^xsd:string ,
                                                                                                              "mitotic telophase"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#id> "PW:0002727"^^xsd:string ;
                                             rdfs:label "mitotic telophase pathway"^^xsd:string .
@@ -51464,7 +51464,7 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "pathway"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Mitotic Prophase"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#id> "PW:0002728"^^xsd:string ;
-                                            rdfs:label "mitotic prophase pathway"^^xsd:string .
+                                            rdfs:label "mitotic prophase pathway"^^xsd:string .
 
 [ rdf:type owl:Axiom ;
    owl:annotatedSource <http://purl.obolibrary.org/obo/PW_0002728> ;
@@ -51774,9 +51774,9 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                             <http://www.geneontology.org/formats/oboInOwl#creation_date> "2025-05-29T11:52:54Z"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "pathway"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "Mitochondrial calcium ion transport"^^xsd:string ,
-                                                                                                             "mitochondrial calcium ion transmembrane transport "^^xsd:string ;
+                                                                                                             "mitochondrial calcium ion transmembrane transport"^^xsd:string ;
                                             <http://www.geneontology.org/formats/oboInOwl#id> "PW:0002742"^^xsd:string ;
-                                            rdfs:label "mitochondrial calcium ion transport pathway"^^xsd:string .
+                                            rdfs:label "mitochondrial calcium ion transport pathway"^^xsd:string .
 
 [ rdf:type owl:Axiom ;
    owl:annotatedSource <http://purl.obolibrary.org/obo/PW_0002742> ;

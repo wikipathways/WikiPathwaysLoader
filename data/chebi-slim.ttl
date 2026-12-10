@@ -8,14 +8,14 @@
 
 <http://purl.enanomapper.net/onto/external/chebi-slim.owl> rdf:type owl:Ontology ;
                                                             <http://purl.obolibrary.org/obo/foaf_homepage> "https://www.ebi.ac.uk/chebi"^^xsd:anyURI ;
-                                                            <http://purl.obolibrary.org/obo/owl_versionInfo> "257" ;
+                                                            <http://purl.obolibrary.org/obo/owl_versionInfo> "258" ;
                                                             <http://purl.obolibrary.org/obo/terms_description> "Chemical Entities of Biological Interest, also known as ChEBI, is a chemical database and ontology of molecular entities focused on 'small' chemical compounds, that is part of the Open Biomedical Ontologies (OBO) effort at the European Bioinformatics Institute (EBI)." ;
                                                             <http://purl.obolibrary.org/obo/terms_license> <https://creativecommons.org/licenses/by/4.0/> ;
                                                             <http://purl.obolibrary.org/obo/terms_title> "ChEBI Ontology" ;
                                                             <http://purl.org/pav/importedFrom> "http://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.obo" ;
                                                             <http://www.geneontology.org/formats/oboInOwl#auto-generated-by> "Slimmer" ;
-                                                            <http://www.geneontology.org/formats/oboInOwl#date> "05:11:2026 18:04" ,
-                                                                                                                "2026-11-10 10:48:55" ;
+                                                            <http://www.geneontology.org/formats/oboInOwl#date> "04:12:2026 12:27" ,
+                                                                                                                "2026-12-10 17:44:58" ;
                                                             <http://www.geneontology.org/formats/oboInOwl#default-namespace> "chebi_ontology" ;
                                                             <http://www.geneontology.org/formats/oboInOwl#hasOBOFormatVersion> "1.2" ;
                                                             <http://www.geneontology.org/formats/oboInOwl#saved-by> "chebi" ;
@@ -82697,16 +82697,6 @@ owl:deprecated rdf:type owl:AnnotationProperty .
                                              <http://www.geneontology.org/formats/oboInOwl#id> "CHEBI:91091" ;
                                              <http://www.geneontology.org/formats/oboInOwl#inSubset> <http://purl.obolibrary.org/obo/3_STAR> ;
                                              rdfs:label "CHIR 99021" .
-
-
-###  http://purl.obolibrary.org/obo/CHEBI_91092
-<http://purl.obolibrary.org/obo/CHEBI_91092> rdf:type owl:Class ;
-                                             rdfs:subClassOf <http://purl.obolibrary.org/obo/CHEBI_76812> ;
-                                             <http://purl.obolibrary.org/obo/IAO_0000115> "An EC 2.7.11.* (protein-serine/threonine kinase) inhibitor that interferes with the action of <em>tau</em>-protein kinase inhibitor (EC 2.7.11.26)." ;
-                                             <http://www.geneontology.org/formats/oboInOwl#hasOBONamespace> "chebi_ontology" ;
-                                             <http://www.geneontology.org/formats/oboInOwl#id> "CHEBI:91092" ;
-                                             <http://www.geneontology.org/formats/oboInOwl#inSubset> <http://purl.obolibrary.org/obo/3_STAR> ;
-                                             rdfs:label "EC 2.7.11.26 (tau-protein kinase) inhibitor" .
 
 
 ###  http://purl.obolibrary.org/obo/CHEBI_91108
